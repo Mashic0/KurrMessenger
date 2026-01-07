@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "chat-android-kotlin-77bf6",
+    "kurrmessenger": "kurrmessenger"
+  },
+  "targets": {},
+  "etags": {}
+}

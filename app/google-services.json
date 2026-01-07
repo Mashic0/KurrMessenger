@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "369469774622",
+    "project_id": "kurrmessenger",
+    "storage_bucket": "kurrmessenger.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369469774622:android:88c79d49111e9d9df4870f",
+        "android_client_info": {
+          "package_name": "com.example.barradenavegacion"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "369469774622-4hqq10k9h0umbhkq303rtm9tcu602hg6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4_v79u_6fbkGwl_M8kaXgwml9J20x8Lw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "369469774622-4hqq10k9h0umbhkq303rtm9tcu602hg6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

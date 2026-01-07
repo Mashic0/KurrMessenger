@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#A1CA6C"
+    tools:context=".RegisterActivity">
+
+    <LinearLayout
+        android:id="@+id/topSection"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toTopOf="@id/bottomSection"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.10"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <LinearLayout
+        android:id="@+id/bottomSection"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/bg_background_b_border"
+        android:padding="24dp"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.90"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/topSection">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nuevo registro"
+            android:textSize="30dp"
+            android:textColor="@color/main_text"
+            android:textStyle="bold"/>
+
+        <FrameLayout
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:layout_marginTop="10dp"
+            android:layout_gravity="center">
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/imgBtnProfilePicture"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:src="@drawable/depositphotos_133352062_stock_illustration_default_placeholder_profile_icon" />
+
+            <Button
+                android:id="@+id/btnSelectProfilePicture"
+                style="@style/Widget.MaterialComponents.ExtendedFloatingActionButton.Icon"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_gravity="top|right"
+                android:background="@drawable/badge_primary"
+                android:backgroundTint="@color/secondary"
+                app:icon="@drawable/ic_edit_pen"
+                app:iconSize="20dp" />
+
+        </FrameLayout>
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/filledTextField"
+                android:layout_width="1dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:hint="Nombre"
+                app:endIconMode="clear_text"
+                android:textColorHint="@color/secondary_text"
+                app:boxStrokeColor="@color/borders_dividers">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/tiEtFirstName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/main_text"
+                    android:textColorHint="@color/secondary_text"
+                    android:textSize="20sp" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <Space
+                android:id="@+id/divider2"
+                android:layout_width="8dp"
+                android:layout_height="match_parent"
+                android:layout_weight="0" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/filledTextField1"
+                android:layout_width="1dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:hint="Apellido"
+                app:endIconMode="clear_text"
+                android:textColorHint="@color/secondary_text"
+                app:boxStrokeColor="@color/borders_dividers">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/tiEtLastName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/main_text"
+                    android:textColorHint="@color/secondary_text"
+                    android:textSize="20sp" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+        </LinearLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/filledTextField5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Fecha de nacimiento"
+            android:textColorHint="@color/secondary_text"
+            app:boxStrokeColor="@color/borders_dividers">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/tiEtBirthday"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:focusable="false"
+                android:inputType="none"
+                android:textColor="@color/main_text"
+                android:textColorHint="@color/secondary_text"
+                android:textSize="20sp" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilMail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:hint="Correo"
+            app:errorEnabled="true"
+            app:endIconMode="clear_text"
+            android:textColorHint="@color/secondary_text"
+            app:boxStrokeColor="@color/borders_dividers">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/tiEtMail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/main_text"
+                android:inputType="textEmailAddress"
+                android:textColorHint="@color/secondary_text"
+                android:textSize="20sp" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="30dp" />
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilPass1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Contraseña"
+            app:errorEnabled="true"
+            app:helperTextEnabled="false"
+            app:counterEnabled="true"
+            app:counterMaxLength="12"
+            app:helperText="Una mayuscula, una minuscula y un número"
+            app:endIconMode="password_toggle"
+            android:textColorHint="@color/secondary_text"
+            app:boxStrokeColor="@color/borders_dividers">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/tiEtPassword1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/main_text"
+                android:inputType="textPassword"
+                android:textColorHint="@color/secondary_text"
+                android:textSize="20sp" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/tilPass2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:errorEnabled="true"
+            android:hint="Confirmar contraseña"
+            app:counterEnabled="true"
+            app:counterMaxLength="12"
+            app:helperTextEnabled="false"
+            app:endIconMode="password_toggle"
+            android:textColorHint="@color/secondary_text"
+            app:boxStrokeColor="@color/borders_dividers">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/tiEtPassword2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/main_text"
+                android:inputType="textPassword"
+                android:textColorHint="@color/secondary_text"
+                android:textSize="20sp" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <Button
+            android:id="@+id/btnContinue"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginVertical="30dp"
+            android:backgroundTint="@color/primary"
+            android:text="Continuar"
+            android:textSize="20sp" />
+
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

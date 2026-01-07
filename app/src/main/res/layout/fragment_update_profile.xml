@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fitsSystemWindows="true">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/topAppBar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="?attr/actionBarSize"
+            android:background="@color/main_background"
+            app:title="Perfil"
+            app:subtitle="Editar perfil"
+            app:titleTextColor="@color/main_text"
+            app:subtitleTextColor="@color/secondary_text"/>
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+
+
+        app:layout_behavior="com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/main_background"
+            android:clipToPadding="false"
+            android:orientation="vertical"
+            android:padding="20sp"
+            tools:layout_editor_absoluteX="1dp"
+            tools:layout_editor_absoluteY="1dp">
+
+            <FrameLayout
+                android:layout_width="166dp"
+                android:layout_height="166dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginHorizontal="100dp"
+                android:layout_marginBottom="20dp"
+                android:layout_gravity="center">
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                    android:id="@+id/ivProfilePicture"
+                    android:layout_width="match_parent"
+                    android:layout_height="166dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/depositphotos_133352062_stock_illustration_default_placeholder_profile_icon" />
+
+                <Button
+                    android:id="@+id/btnSelectProfilePicture"
+                    style="@style/Widget.MaterialComponents.ExtendedFloatingActionButton.Icon"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_gravity="top|right"
+                    android:background="@drawable/badge_primary"
+                    android:backgroundTint="@color/secondary"
+                    app:icon="@drawable/ic_edit_pen"
+                    app:iconSize="20dp" />
+
+            </FrameLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/filledTextField"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20sp"
+                android:hint="Nombre"
+                app:endIconMode="clear_text"
+                android:textColorHint="@color/secondary_text"
+                app:boxStrokeColor="@color/borders_dividers">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/tiEtEditFirstName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/main_text"
+                    android:inputType="text"
+                    android:textColorHint="#FFFFFF"
+                    android:textSize="20sp" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/filledTextFieldLN"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20sp"
+                android:hint="Apellido"
+                app:endIconMode="clear_text"
+                android:textColorHint="@color/secondary_text"
+                app:boxStrokeColor="@color/borders_dividers">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/tiEtEditLastName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text"
+                    android:textColor="@color/main_text"
+                    android:textColorHint="#FFFFFF"
+                    android:textSize="20sp" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/tilEditMail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20sp"
+                android:hint="Correo"
+                app:endIconMode="clear_text"
+                android:textColorHint="@color/secondary_text"
+                app:boxStrokeColor="@color/borders_dividers">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/tiEtEditMail"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="textEmailAddress"
+                    android:textColor="@color/main_text"
+                    android:textSize="20sp" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/filledTextFieldB"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20sp"
+                android:hint="Fecha de nacimiento"
+                android:textColorHint="@color/secondary_text"
+                app:boxStrokeColor="@color/borders_dividers">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/tiEtEditBirthday"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:clickable="true"
+                    android:focusable="false"
+                    android:inputType="none"
+                    android:textColor="@color/main_text"
+                    android:textSize="20sp" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <Button
+                android:id="@+id/btnEnterUpdate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="80sp"
+                android:layout_marginBottom="20sp"
+                android:backgroundTint="@color/primary"
+                android:text="Actualizar" />
+
+            <Button
+                android:id="@+id/btnClose"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="80sp"
+                android:backgroundTint="@color/secondary"
+                android:text="Cerrar" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
